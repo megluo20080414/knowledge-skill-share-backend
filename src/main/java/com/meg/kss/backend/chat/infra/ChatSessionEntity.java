@@ -13,7 +13,9 @@ public class ChatSessionEntity {
     @Id
     private UUID id;
 
-    @Column(nullable = false)
+    // 💡 CRITICAL FIX: Add unique = true to prevent multiple sessions
+    // for the same help request ID.
+    @Column(nullable = false, unique = true) 
     private UUID requestId;
 
     @Column(nullable = false)

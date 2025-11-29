@@ -82,7 +82,6 @@ public List<HelpRequestResponse> listRequests(
             .toList();
 }
 
-
     @PostMapping("/{id}/claim")
     public HelpRequestResponse claim(
             @PathVariable UUID id,

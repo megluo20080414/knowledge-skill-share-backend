@@ -11,9 +11,8 @@ public interface HelpRequestRepository {
     Optional<HelpRequest> findById(UUID id);
 
     List<HelpRequest> findOpenRequests(int page, int size);
-
-   
-        List<HelpRequest> findByStatus(HelpRequestStatus status, int page, int size);
+    
+    List<HelpRequest> findByStatus(HelpRequestStatus status, int page, int size);
  
-        List<HelpRequest> findAll(int page, int size);
+    List<HelpRequest> findAll(int page, int size);
 }
